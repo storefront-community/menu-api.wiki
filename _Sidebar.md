@@ -2,11 +2,13 @@ _**Overview**_
 
 * [[Home]]
 * [[Basic concepts]]
-* [[Technologies]]
 
-_**Running**_
+_**Run on server**_
 
+* [[Prerequisites]]
 * [[Configuration]]
-* [[Dependencies]]
-* [[Docker image]]
 * [[Debug locally]]
+
+_**Run Docker container**_
+
+* [[Docker image]]
