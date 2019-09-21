@@ -1,1 +1,0 @@
-A list of dishes available in a restaurant. Including items, categories and pictures.
