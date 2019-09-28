@@ -9,7 +9,8 @@ Before you start:
 
 ### Configuration file
 
-Create a configuration file `appsettings.json` at project root directory .
+Create a configuration file `appsettings.json` at project root directory.
+See the following examples and make the appropriate changes to match your use case.
 
 ```json
 {
