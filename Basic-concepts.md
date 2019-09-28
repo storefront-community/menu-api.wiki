@@ -12,8 +12,8 @@ Item is what is served to the customer, for example: dishes, drinks, desserts, e
 
 ### Option groups
 
-Option group is more like a question, a suggest or a requirement to create the order, for example: *More flavor to your burger?* or *Choose the size of your pizza*. An option group can be required or optional, can be single choice or multiple choice and can have one or more options.
+Option group is more like a question, a suggest or a requirement to create the order, for example: *More flavor to your burger?* or *Please choose the size of your pizza*. An option group can be required or optional, can be single choice or multiple choice and can have one or more options.
 
 ### Option
 
-An option can be a topping, *double bacon* for example, or a prerequisite option that the customer need to decide, *large pizza* for example. It may have a price or may be offered for free.
+An option can be a topping, *Double bacon* for example, or a prerequisite option that the customer need to decide, *Large pizza* for example. It may have a price or may be offered for free.
