@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Basic concepts]]
-* [[Prerequisites]]
+* [[Requirements]]
 * [[Configuration]]
 * [[Debug locally]]
 * [[Docker image]]
