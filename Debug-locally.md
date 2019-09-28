@@ -7,6 +7,39 @@ Before you start:
   [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
 - Install [VS Code](https://code.visualstudio.com/) (or your preferred editor)
 
+### Configuration file
+
+Create a configuration file `appsettings.json` at project root directory .
+
+```json
+{
+  "AllowedHosts": "*",
+  "ConnectionString": "",
+  "JWT": {
+    "Issuer": "http://api.localhost/",
+    "Audience": "http://client.localhost/",
+    "Secret": ""
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning"
+    }
+  },
+  "RabbitMQ": {
+    "Host": "amqp://user:pass@hostName:port/vhost",
+    "Exchange": "StorefrontCommunity"
+  },
+  "Sentry": {
+    "Dsn": "",
+    "IncludeRequestPayload": true,
+    "IncludeActivityData": true,
+    "Logging": {
+      "MinimumBreadcrumbLevel": "Warning"
+    }
+  }
+}
+```
+
 ### Using PostgreSQL
 
 To create/drop a PotgreSQL database on Linux:
