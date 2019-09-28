@@ -16,4 +16,4 @@ Option group is more like a question, a suggest or a requirement to create the o
 
 ### Option
 
-An option can be a topping, *Double bacon* for example, or a prerequisite option that the customer need to decide, *Large pizza* for example. It may have a price or may be offered for free.
+An option can be a topping, *Double bacon* for example, or a prerequisite that the customer need to decide, *Large pizza* for example. It may have a price or may be offered for free.
