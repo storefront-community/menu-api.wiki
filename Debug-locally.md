@@ -17,8 +17,8 @@ See the following example and make the appropriate changes to match your use cas
   "AllowedHosts": "*",
   "ConnectionString": "",
   "JWT": {
-    "Issuer": "http://api.localhost/",
-    "Audience": "http://client.localhost/",
+    "Issuer": "http://api.example.com/",
+    "Audience": "http://client.example.com/",
     "Secret": ""
   },
   "Logging": {
