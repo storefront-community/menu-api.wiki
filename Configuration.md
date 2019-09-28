@@ -39,7 +39,7 @@ Create a configuration file `appsettings.json` at project root directory .
 
 ### Environment file
 
-In case you are running the API as a service on Linux using `systemd`, you can create an environment configuration file (e.g. `storefront.conf`). This is also the same key-value pair that you can use as environment variables.
+Use an environment configuration file (e.g. `gallery-api.conf`) if you are running the API in a Docker container or as a service on Linux. This is also the same key-value pair that you can use as environment variables on Windows.
 
 ```bash
 Storefront_Menu__AllowedHosts="*"
