@@ -4,19 +4,19 @@ Create an environment configuration file (e.g. `menu-api.conf`).
 See the following example and make the appropriate changes to match your use case.
 
 ```bash
-Storefront_Menu__AllowedHosts="*"
-Storefront_Menu_ConnectionString=""
-Storefront_Menu_JWT__Issuer="http://api.example.com/"
-Storefront_Menu_JWT__Audience="http://client.example.com/"
-Storefront_Menu_JWT__Secret=""
-Storefront_Menu_Logging_LogLevel__Default="Warning"
-Storefront_Menu_RabbitMQ__Host="amqp://user:pass@host:port/vhost"
-Storefront_Menu_RabbitMQ__Exchange="StorefrontCommunity"
-Storefront_Menu_RabbitMQ__Queue="StorefrontCommunity"
-Storefront_Menu_Sentry__Dsn=""
-Storefront_Menu_Sentry__IncludeRequestPayload="true"
-Storefront_Menu_Sentry__IncludeActivityData="true"
-Storefront_Menu_Sentry_Logging__MinimumBreadcrumbLevel="Warning"
+StorefrontCommunity_Menu__AllowedHosts="*"
+StorefrontCommunity_Menu_ConnectionString=""
+StorefrontCommunity_Menu_JWT__Issuer="http://api.example.com/"
+StorefrontCommunity_Menu_JWT__Audience="http://client.example.com/"
+StorefrontCommunity_Menu_JWT__Secret=""
+StorefrontCommunity_Menu_Logging_LogLevel__Default="Warning"
+StorefrontCommunity_Menu_RabbitMQ__Host="amqp://user:pass@host:port/vhost"
+StorefrontCommunity_Menu_RabbitMQ__Exchange="StorefrontCommunity"
+StorefrontCommunity_Menu_RabbitMQ__Queue="StorefrontCommunity"
+StorefrontCommunity_Menu_Sentry__Dsn=""
+StorefrontCommunity_Menu_Sentry__IncludeRequestPayload="true"
+StorefrontCommunity_Menu_Sentry__IncludeActivityData="true"
+StorefrontCommunity_Menu_Sentry_Logging__MinimumBreadcrumbLevel="Warning"
 ```
 
 Replace the word `VERSION` with the desired version and run the command to start the container.
