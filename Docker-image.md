@@ -3,7 +3,7 @@
 Replace the word `VERSION` with the desired version of the Docker image and make appropriate changes to the environment variables to match your use case.
 
 ```bash
-docker container run \
+docker container run -d \
     --name menu-api \
     --hostname menu-api \
     -p 5010:80 \
