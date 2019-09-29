@@ -15,10 +15,10 @@ See the following example and make the appropriate changes to match your use cas
 ```json
 {
   "AllowedHosts": "*",
-  "ConnectionString": "",
+  "ConnectionString": "Database-Connection-String",
   "JWT": {
-    "Issuer": "http://api.example.com/",
-    "Audience": "http://client.example.com/",
+    "Issuer": "http://api.example/",
+    "Audience": "http://client.example/",
     "Secret": ""
   },
   "Logging": {
@@ -28,10 +28,11 @@ See the following example and make the appropriate changes to match your use cas
   },
   "RabbitMQ": {
     "Host": "amqp://user:pass@hostName:port/vhost",
-    "Exchange": "StorefrontCommunity"
+    "Exchange": "storefront-community.exchange",
+    "Queue": "menu-api.queue",
   },
   "Sentry": {
-    "Dsn": "",
+    "Dsn": "https://public-key@sentry.io/project-id",
     "IncludeRequestPayload": true,
     "IncludeActivityData": true,
     "Logging": {
