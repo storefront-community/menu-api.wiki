@@ -5,7 +5,7 @@ See the following example and make the appropriate changes to match your use cas
 
 ```bash
 StorefrontCommunity_Menu__AllowedHosts="*"
-StorefrontCommunity_Menu_ConnectionString=""
+StorefrontCommunity_Menu__ConnectionString=""
 StorefrontCommunity_Menu_JWT__Issuer="http://api.example.com/"
 StorefrontCommunity_Menu_JWT__Audience="http://client.example.com/"
 StorefrontCommunity_Menu_JWT__Secret=""
