@@ -22,5 +22,5 @@ StorefrontCommunity_Menu_Sentry_Logging__MinimumBreadcrumbLevel="Warning"
 Replace the word `VERSION` with the desired version and run the command to start the container.
 
 ```bash
-docker container run -p 5000:80 menu-api:VERSION --env-file /path/to/menu-api.conf
+docker container run -p 5010:80 menu-api:VERSION --env-file /path/to/menu-api.conf
 ```
