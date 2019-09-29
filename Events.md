@@ -1,4 +1,4 @@
-### Events consumed/produced on message broker
+### Events consumed/produced through message broker
 
 Menu API produces this events:
 
