@@ -1,6 +1,6 @@
 ### Events consumed/produced on message broker
 
-The Menu API produces this events:
+Menu API produces this events:
 
 - `menu.item-group.created` : Item group created
 - `menu.item-group.updated` : Item group updated
