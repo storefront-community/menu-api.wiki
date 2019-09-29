@@ -19,7 +19,7 @@ See the following example and make the appropriate changes to match your use cas
   "JWT": {
     "Issuer": "http://api.example/",
     "Audience": "http://client.example/",
-    "Secret": ""
+    "Secret": "Strong-Secret"
   },
   "Logging": {
     "LogLevel": {
