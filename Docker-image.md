@@ -11,7 +11,7 @@ docker container run -d \
   -e ASPNETCORE_ConnectionString=""
   -e ASPNETCORE_JWT__Issuer="http://api.example.com/"
   -e ASPNETCORE_JWT__Audience="http://client.example.com/"
-  -e ASPNETCORE_JWT__Secret=""
+  -e ASPNETCORE_JWT__Secret="Strong-Secret"
   -e ASPNETCORE_Logging_LogLevel__Default="Warning"
   -e ASPNETCORE_RabbitMQ__Host="amqp://user:pass@host:port/vhost"
   -e ASPNETCORE_RabbitMQ__Exchange="storefront-community.exchange"
