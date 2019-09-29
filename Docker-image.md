@@ -8,7 +8,7 @@ docker container run -d \
   --hostname menu-api \
   -p 5010:80 \
   -e ASPNETCORE_AllowedHosts="*"
-  -e ASPNETCORE_ConnectionString=""
+  -e ASPNETCORE_ConnectionString="Database-Connection-String"
   -e ASPNETCORE_JWT__Issuer="http://api.example.com/"
   -e ASPNETCORE_JWT__Audience="http://client.example.com/"
   -e ASPNETCORE_JWT__Secret="Strong-Secret"
