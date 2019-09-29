@@ -43,7 +43,7 @@ See the following example and make the appropriate changes to match your use cas
 
 ### Using PostgreSQL
 
-To create/drop a PotgreSQL database on Linux:
+To create/drop a PotgreSQL database running in Docker container:
 
 ```bash
 # Create database
