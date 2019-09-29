@@ -4,22 +4,21 @@ Replace the word `VERSION` with the desired version of the Docker image and make
 
 ```bash
 docker container run -d \
-    --name menu-api \
-    --hostname menu-api \
-    -p 5010:80 \
-    -e ASPNETCORE_AllowedHosts="*"
-    -e ASPNETCORE_ConnectionString=""
-    -e ASPNETCORE_JWT__Issuer="http://api.example.com/"
-    -e ASPNETCORE_JWT__Audience="http://client.example.com/"
-    -e ASPNETCORE_JWT__Secret=""
-    -e ASPNETCORE_Logging_LogLevel__Default="Warning"
-    -e ASPNETCORE_RabbitMQ__Host="amqp://user:pass@host:port/vhost"
-    -e ASPNETCORE_RabbitMQ__Exchange="storefront-community.exchange"
-    -e ASPNETCORE_RabbitMQ__Queue="menu-api.queue"
-    -e ASPNETCORE_Sentry__Dsn=""
-    -e ASPNETCORE_Sentry__IncludeRequestPayload="true"
-    -e ASPNETCORE_Sentry__IncludeActivityData="true"
-    -e ASPNETCORE_Sentry_Logging__MinimumBreadcrumbLevel="Warning"
-    storefront.community/api/menu:VERSION
-
+  --name menu-api \
+  --hostname menu-api \
+  -p 5010:80 \
+  -e ASPNETCORE_AllowedHosts="*"
+  -e ASPNETCORE_ConnectionString=""
+  -e ASPNETCORE_JWT__Issuer="http://api.example.com/"
+  -e ASPNETCORE_JWT__Audience="http://client.example.com/"
+  -e ASPNETCORE_JWT__Secret=""
+  -e ASPNETCORE_Logging_LogLevel__Default="Warning"
+  -e ASPNETCORE_RabbitMQ__Host="amqp://user:pass@host:port/vhost"
+  -e ASPNETCORE_RabbitMQ__Exchange="storefront-community.exchange"
+  -e ASPNETCORE_RabbitMQ__Queue="menu-api.queue"
+  -e ASPNETCORE_Sentry__Dsn=""
+  -e ASPNETCORE_Sentry__IncludeRequestPayload="true"
+  -e ASPNETCORE_Sentry__IncludeActivityData="true"
+  -e ASPNETCORE_Sentry_Logging__MinimumBreadcrumbLevel="Warning"
+  storefront.community/api/menu:VERSION
 ```
